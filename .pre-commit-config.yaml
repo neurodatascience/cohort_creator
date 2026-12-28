@@ -27,13 +27,13 @@ repos:
         args: [--mapping, '4', --sequence, '4', --offset, '0']
 
 -   repo: https://github.com/macisamuele/language-formatters-pre-commit-hooks
-    rev: v2.16.0
+    rev: v2.17.0
     hooks:
     -   id: pretty-format-toml
         args: [--autofix, --indent, '4']
 
 -   repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.6
+    rev: v0.17.8
     hooks:
     -   id: ruff-check
         args: [--fix]
@@ -55,13 +55,13 @@ repos:
         additional_dependencies: [tomli]
 
 -   repo: https://github.com/facebook/pyrefly-pre-commit
-    rev: 1.5.2
+    rev: 1.5.3
     hooks:
     -   id: pyrefly-check
         additional_dependencies: [numpy, pandas-stubs, pydantic, types-requests, types-PyYAML]
 
 -   repo: https://github.com/hadolint/hadolint
-    rev: v2.16.1
+    rev: v2.18.0
     hooks:
     -   id: hadolint-docker
         name: Lint Dockerfiles
